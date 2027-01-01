@@ -72,7 +72,7 @@ motto:      "Backups are useless. Restores are priceless."
 
 | repo | what it does | stack |
 |:--|:--|:--|
-| [`tidbcloud-metrics`](https://github.com/yinx0004/tidbcloud-metrics) | Pull TiDB Cloud metrics into your own monitoring | Python · Prometheus |
+| [`tidbcloud-metrics`](https://github.com/yinx0004/tidbcloud-metrics) | TiDB Cloud cluster capacity planning | Python · Prometheus |
 | [`seatalk-webhook`](https://github.com/yinx0004/seatalk-webhook) | Grafana/Prometheus alerts → SeaTalk + Vonage voice call | Python |
 | [`tidb-clickhouse`](https://github.com/yinx0004/tidb-clickhouse) | TiDB → ClickHouse sync for analytics | Python |
 | [`haproxy-peers`](https://github.com/yinx0004/haproxy-peers) | HAProxy peer sync & HA setup | Shell |
